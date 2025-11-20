@@ -1,0 +1,4 @@
+{
+  "/api/riddle/route": "app/api/riddle/route.js",
+  "/page": "app/page.js"
+}

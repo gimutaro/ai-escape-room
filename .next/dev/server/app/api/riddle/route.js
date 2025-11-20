@@ -1,0 +1,11 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/riddle/route.js")
+R.c("server/chunks/[root-of-the-server]__1cdac4ba._.js")
+R.c("server/chunks/e76b6_next_90cd10ce._.js")
+R.c("server/chunks/e76b6_google-auth-library_2ca239b9._.js")
+R.c("server/chunks/e76b6_ws_1a8536c6._.js")
+R.c("server/chunks/e76b6_@google_genai_dist_node_index_mjs_4bed9388._.js")
+R.c("server/chunks/e76b6_648cf985._.js")
+R.c("server/chunks/[root-of-the-server]__6754d8c8._.js")
+R.c("server/chunks/ai-escape-room__next-internal_server_app_api_riddle_route_actions_581ca34e.js")
+R.m("[project]/ai-escape-room/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/ai-escape-room/app/api/riddle/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/ai-escape-room/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/ai-escape-room/app/api/riddle/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
